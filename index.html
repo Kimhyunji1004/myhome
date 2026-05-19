@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>이력서 | 지원자 이름</title>
+    <!-- Tailwind CSS CDN (최신 v4 반영) -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- 구글 폰트 (눈에 편한 프리텐다드 스타일의 Noto Sans 적용) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Noto Sans KR', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased scroll-smooth">
+
+    <!-- 1. 네비게이션 바 (상단 고정) -->
+    <nav class="fixed top-0 left-0 right-0 bg-white/80 backdrop-blur-md border-b border-slate-200 z-50">
+        <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
+            <span class="text-xl font-bold text-slate-900 tracking-tight">RESUME</span>
+            <div class="flex gap-6 text-sm font-medium text-slate-600">
+                <a href="#about" class="hover:text-blue-600 transition">소개</a>
+                <a href="#skills" class="hover:text-blue-600 transition">역량</a>
+                <a href="#experience" class="hover:text-blue-600 transition">경력/경험</a>
+                <a href="#projects" class="hover:text-blue-600 transition">주요성과</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. 히어로 섹션 (첫인상) -->
+    <header id="about" class="pt-32 pb-20 bg-white border-b border-slate-200">
+        <div class="max-w-5xl mx-auto px-6 grid md:grid-cols-3 gap-12 items-center">
+            <!-- 프로필 정보 -->
+            <div class="md:col-span-2 space-y-6">
+                <span class="bg-blue-50 text-blue-600 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider">주도적인 문제 해결사</span>
+                <h1 class="text-4xl md:text-5xl font-bold text-slate-900 tracking-tight leading-tight">
+                    안녕하세요,<br><span class="text-blue-600">김현지</span>입니다.
+                </h1>
+                <p class="text-lg text-slate-600 leading-relaxed max-w-2xl">
+                    반려동물 산업에서 현장 경험을 쌓으며 고객의 정성적인 니즈를 정량적인 데이터로 전환하는 프로세스를 경험했습니다. 
+    이를 바탕으로 문제를 선제적으로 정의하고, 효율적인 솔루션을 구축하는 것에 보람을 느낍니다.
+                </p>
+                <!-- 연락처 정보 리스트 -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-slate-600 pt-4 border-t border-slate-100">
+                    <div><strong class="text-slate-900 w-16 inline-block">이메일</strong> skylisa1004@naver.com</div>
+                    <div><strong class="text-slate-900 w-16 inline-block">연락처</strong> 010-7419-5852</div>
+                    <div><strong class="text-slate-900 w-16 inline-block">기타링크</strong> https://www.instagram.com/maru_nuna89</div>
+                </div>
+            </div>
+            <!-- 프로필 이미지 영역 -->
+            <div class="flex justify-center">
+                <div class="w-48 h-48 md:w-56 md:h-56 bg-slate-100 rounded-2xl border border-slate-200 shadow-inner flex items-center justify-center text-slate-400 text-sm overflow-hidden">
+                    <!-- 본인 사진이 있다면 아래 img 태그 주석을 해제하고 경로를 넣으세요 -->
+                    <!-- <<<img src="file:///C:/AI/김현지.JPG" alt="김현지 프로필 사진">>> -->
+
+                    <span><<<<img src="" >
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. 핵심 역량 (Skills / Strengths) -->
+    <section id="skills" class="py-20 max-w-5xl mx-auto px-6">
+        <h2 class="text-2xl font-bold text-slate-900 mb-2">핵심 역량</h2>
+        <p class="text-sm text-slate-500 mb-10">보유한 전문 기술 및 직무 수행 능력을 나타냅니다.</p>
+        
+        <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+            <!-- 역량 카드 1 -->
+            <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-xs">
+                <h3 class="font-bold text-slate-900 mb-2">커뮤니케이션 및 조율</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">부서 간 이해관계를 조율하고 협업을 이끌어내어 프로젝트 목표를 기한 내에 달성합니다.</p>
+            </div>
+            <!-- 역량 카드 2 -->
+            <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-xs">
+                <h3 class="font-bold text-slate-900 mb-2">데이터 분석 및 활용</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">구글 애널리틱스, 엑셀 등을 활용해 정량적 지표를 분석하고 개선점을 도출할 수 있습니다.</p>
+            </div>
+            <!-- 역량 카드 3 -->
+            <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-xs">
+                <h3 class="font-bold text-slate-900 mb-2">툴 활용 능력 (Tools)</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">Slack, Notion, Figma, MS Office 등 협업 및 문서화 툴을 능숙하게 다룹니다.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. 경력 사항 및 활동 (Experience / Education) -->
+    <section id="experience" class="py-20 bg-white border-t border-b border-slate-200">
+        <div class="max-w-5xl mx-auto px-6">
+            <h2 class="text-2xl font-bold text-slate-900 mb-2">경력 및 활동 사항</h2>
+            <p class="text-sm text-slate-500 mb-12"></p>
+            
+            <div class="space-y-12 relative before:absolute before:top-2 before:bottom-2 before:left-4 md:before:left-40 before:w-0.5 before:bg-slate-200">
+                <!-- 타임라인 아이템 1 -->
+                <div class="relative flex flex-col md:flex-row md:gap-12 pl-10 md:pl-0">
+                    <div class="md:w-32 text-sm font-semibold text-slate-500 md:text-right md:pt-0.5 mb-2 md:mb-0">
+                        2025.01 - 현재
+                    </div>
+                    <div class="absolute left-3.5 md:left-40 w-2.5 h-2.5 bg-blue-600 rounded-full ring-4 ring-white -translate-x-1/2 mt-1.5"></div>
+                    <div class="flex-1 space-y-2">
+                        <h3 class="text-lg font-bold text-slate-900">서울대공원 — <span class="text-slate-600 font-medium text-base">교육팀 인턴</span></h3>
+                        <p class="text-sm text-slate-600">동물교육 프로그램 운영 지원, 교육용 동물 사육 및 관리, 교육 시설 유지·관리, 교육 영상 및 홍보물 제작
+</p>
+                    </div>
+                </div>
+
+                <!-- 타임라인 아이템 2 -->
+                <div class="relative flex flex-col md:flex-row md:gap-12 pl-10 md:pl-0">
+                    <div class="md:w-32 text-sm font-semibold text-slate-500 md:text-right md:pt-0.5 mb-2 md:mb-0">
+                        2024.03 - 2024.08
+                    </div>
+                    <div class="absolute left-3.5 md:left-40 w-2.5 h-2.5 bg-slate-300 rounded-full ring-4 ring-white -translate-x-1/2 mt-1.5"></div>
+                    <div class="flex-1 space-y-2">
+                        <h3 class="text-lg font-bold text-slate-900">OO 대외활동 연합 — <span class="text-slate-600 font-medium text-base">프로젝트 팀장</span></h3>
+                        <p class="text-sm text-slate-600">팀원 5명과 함께 디지털 소외 계층을 위한 교육 콘텐츠 기획 및 배포 프로젝트 총괄 진행.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. 주요 프로젝트 및 성과 (Projects) -->
+    <section id="projects" class="py-20 max-w-5xl mx-auto px-6">
+        <h2 class="text-2xl font-bold text-slate-900 mb-2">주요 성과 및 프로젝트</h2>
+        <p class="text-sm text-slate-500 mb-10"></p>
+        
+        <div class="space-y-8">
+            <!-- 프로젝트 카드 1 -->
+            <div class="bg-white border border-slate-200 rounded-xl p-6 md:p-8 shadow-xs">
+                <div class="flex flex-wrap justify-between items-start gap-4 mb-4">
+                    <div>
+                        <span class="text-xs font-bold text-blue-600 tracking-wide uppercase bg-blue-50 px-2.5 py-1 rounded">대표 프로젝트</span>
+                        <h3 class="text-xl font-bold text-slate-900 mt-2">시니어 디지털 역량 강화 교육 프로젝트</h3>
+                    </div>
+                    <span class="text-sm font-medium text-slate-500">2026.03 (1개월)</span>
+                </div>
+                <p class="text-slate-600 text-sm mb-6 leading-relaxed">
+                    디지털 기기 사용에 어려움을 겪는 고령층을 대상으로 한 맞춤형 튜터링 프로그램을 기획하고 운영했습니다. 교재 제작부터 현장 조율까지 전 과정을 리드했습니다.
+                </p>
+                <div class="bg-slate-50 rounded-lg p-4 space-y-2 border border-slate-100">
+                    <h4 class="text-xs font-bold text-slate-700 uppercase tracking-wider">주요 성과 (Key Accomplishments)</h4>
+                    <ul class="text-sm text-slate-600 list-disc pl-5 space-y-1">
+                        <li>자체 기획 교육 커리큘럼 만족도 평가 **95%** 달성</li>
+                        <li>기관 연계를 통해 총 **50명 이상의 수강생** 수료 완료</li>
+                        <li>기존 교육 프로세스 매뉴얼화를 통해 준비 시간 **30% 단축**</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. 푸터 -->
+    <footer class="bg-slate-900 text-slate-400 py-12 text-center text-sm border-t border-slate-800">
+        <p class="mb-2 text-white font-medium">끝까지 읽어주셔서 감사합니다.</p>
+        <p>본 이력서는 제출용으로 상시 업데이트됩니다.</p>
+        <p class="text-xs text-slate-600 mt-6">&copy; 2026 김현지. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
